@@ -15,5 +15,5 @@ html = re.sub(r' srcset="[^"]*" sizes="[^"]*"', "", html)
 html = html.replace('<script src="assets/lenis.min.js"></script>',
                     "<script>" + (root / "assets/lenis.min.js").read_text() + "</script>")
 html = re.sub(r'(src=|href=)"(assets/[^"]+)"', lambda m: f'{m[1]}"{uri(m[2])}"', html)
-html = html.replace("url(assets/onest.woff2)", f"url({uri('assets/onest.woff2')})")
+html = html.replace("url(assets/geist.woff2)", f"url({uri('assets/geist.woff2')})")
 pathlib.Path(sys.argv[1]).write_text(html, encoding="utf-8")

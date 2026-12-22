@@ -3,7 +3,10 @@
 Static site, no build step. Upload everything in this folder to the web root of `www.seedittechnologies.com`.
 
 - `index.html`: page, styles and script. Programme, pathway and FAQ copy is plain HTML.
-- `assets/`: logo, sprout artwork (original 3D renders), Onest font (SIL OFL 1.1), Lenis 1.1.18 (MIT).
+- `assets/`: logo, Geist font (SIL OFL 1.1), Lenis 1.1.18 (MIT) and photos.
+  - `student-*.webp`: licensed Adobe Stock photos with the background removed. They are models, not SEED students, so do not caption them as such. Stock numbers: laptop 609826336, notebooks 420067884, coding 1908958352, workshop 417639656, pointing 624044568, smiling 219901847, writing 427177946, interview 373258499, confident 279614079.
+  - `founder-*.webp`: brochure portraits with the background removed and colour softened. Faces are not altered. Replace with original camera photos when available.
+  - All photos are transparent. The shared background is the `--photo` colour in `index.html`.
 - `robots.txt`, `sitemap.xml`: assume the domain above. Change them, the canonical tag and the Open Graph URLs if it differs.
 - `python3 bundle.py out.html`: writes a single self-contained HTML file.
 
